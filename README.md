@@ -1,25 +1,28 @@
 # Career Copilot
 
-Reads the CVs for a job, ranks them, and shows HR the reason for every score. Used at WISE AI for 20+ open positions.
+HR has to compare many CVs for one job, and a score alone doesn't say why someone is ranked first. This tool reads the CVs, ranks them, and shows what in each CV the score came from.
 
-![How it works, step by step](assets/how-it-works.gif)
+<table>
+<tr><td width="120"><b>Made for</b></td><td>The HR team at WISE AI</td></tr>
+<tr><td width="120"><b>My part</b></td><td>I built it alone</td></tr>
+<tr><td width="120"><b>Now</b></td><td>Used inside WISE AI for 20+ open positions</td></tr>
+<tr><td width="120"><b>Made with</b></td><td>Python, FastAPI, React, an LLM API, and OCR for scanned CVs</td></tr>
+</table>
 
-<br>
+## How it works
 
-![From open positions to one candidate's score](assets/career.gif)
-*The real tool, from open positions to one candidate.*
-
-<br>
-
-![Score breakdown](assets/career-score.png)
-*Every score opens to show what in the CV it came from.*
-
-<br>
+![HR marks what matters, the AI gives marks, code adds them up](assets/how-it-works.gif)
 
 The AI only gives marks from 0 to 5. Plain code adds them up, and must-have requirements count double.
 
-I built it alone.
+## The real tool
 
-Made with Python, FastAPI, React, an LLM API and OCR for scanned CVs.
+From open positions to one candidate.
+
+![From open positions to one candidate's score](assets/career.gif)
+
+Every score opens to show the reason, so HR can disagree with it.
+
+![Score breakdown](assets/career-score.png)
 
 <sub>The first animation is an illustration. The screens are the real tool with made-up candidates. The code belongs to my employer.</sub>
